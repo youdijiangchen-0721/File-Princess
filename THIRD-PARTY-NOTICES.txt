@@ -1,5 +1,12 @@
 File Princess — third-party notices
 
+Grok character design by ZipZipPipe, adapted for File Princess.
+Artist: https://www.pixiv.net/users/18604994
+Original design: https://www.pixiv.net/artworks/148186519 (image 8)
+Chibi reference: https://www.bilibili.com/video/BV1tE9XBbErS/?t=29
+Reference collection: https://github.com/shuaizenge/ai-girls/tree/main/characters/grok
+See ASSETS.md for scope and attribution. Character artwork is excluded from the code license.
+
 Installer built with Inno Setup (https://jrsoftware.org/).
 
 Inno Setup License

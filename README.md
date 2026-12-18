@@ -171,6 +171,12 @@ The script writes the installer to `安装包输出\`. After verification it rem
 
 ---
 
+### 角色署名 · Character credits
+
+角色改编自 [ZipZipPipe](https://space.bilibili.com/4168597) 的 Grok 娘。感谢 [shuaizenge/ai-girls](https://github.com/shuaizenge/ai-girls/tree/main/characters/grok) 整理参考素材。角色美术不适用本项目的 MIT 许可证。
+
+The character is adapted from [ZipZipPipe](https://www.pixiv.net/users/18604994)’s fan design of Grok. Reference art was collected by [shuaizenge/ai-girls](https://github.com/shuaizenge/ai-girls). The MIT license excludes the character artwork.
+
 **许可证 · License**　[MIT](LICENSE)（源码与文档 / code and documentation） · [美术与媒体 / Artwork and media](ASSETS.md) · [第三方声明 / Third-party notices](THIRD-PARTY-NOTICES.txt)
 
-**作者与发布者 · Author and publisher**　[youdijiangchen-0721](https://github.com/youdijiangchen-0721)
+**程序开发与发布 · Software developer and publisher**　[youdijiangchen-0721](https://github.com/youdijiangchen-0721)
