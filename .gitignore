@@ -1,0 +1,42 @@
+# Local builds, installers, local shortcuts and developer tools
+/target/
+/安装包输出/
+/installer/tools/
+/installer/uninstall-preview.png
+/installer/farewell.png
+/installer/Farewell.ps1
+*.exe
+*.dll
+*.pdb
+*.msi
+*.lnk
+*.zip
+*.log
+*.tmp
+*.bak
+*.user
+*.suo
+/GlassPet-fixed/
+
+# Working art and non-release renders
+/例图/
+/art-source/
+/*-preview.mp4
+/palette-preview.png
+
+# Editor, OS and personal configuration
+.vs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.kdbx
+.cargo/credentials*

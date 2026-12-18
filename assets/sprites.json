@@ -1,0 +1,245 @@
+{
+  "actions": {
+    "carry": {
+      "anchor": [
+        96,
+        96
+      ],
+      "carry_anchor": [
+        78,
+        -12
+      ],
+      "file": "carry.png",
+      "fps": 40,
+      "frame_count": 10,
+      "frame_height": 192,
+      "frame_width": 192,
+      "loop": true
+    },
+    "drop": {
+      "anchor": [
+        96,
+        96
+      ],
+      "carry_anchor": [
+        78,
+        -12
+      ],
+      "file": "drop.png",
+      "fps": 22.5,
+      "frame_count": 17,
+      "frame_height": 192,
+      "frame_width": 192,
+      "loop": false
+    },
+    "empty_mask": {
+      "anchor": [
+        96,
+        96
+      ],
+      "carry_anchor": [
+        78,
+        -12
+      ],
+      "file": "empty_mask.png",
+      "fps": 1,
+      "frame_count": 1,
+      "frame_height": 192,
+      "frame_width": 192,
+      "loop": false
+    },
+    "glance": {
+      "anchor": [
+        96,
+        111
+      ],
+      "carry_anchor": [
+        78,
+        -12
+      ],
+      "file": "glance.png",
+      "fps": 25,
+      "frame_count": 10,
+      "frame_height": 192,
+      "frame_width": 192,
+      "loop": false
+    },
+    "jump": {
+      "anchor": [
+        96,
+        96
+      ],
+      "carry_anchor": [
+        78,
+        -12
+      ],
+      "file": "jump.png",
+      "fps": 40,
+      "frame_count": 20,
+      "frame_height": 192,
+      "frame_width": 192,
+      "loop": false
+    },
+    "open": {
+      "anchor": [
+        96,
+        96
+      ],
+      "carry_anchor": [
+        78,
+        -12
+      ],
+      "file": "open.png",
+      "fps": 33.6,
+      "frame_count": 21,
+      "frame_height": 192,
+      "frame_width": 192,
+      "loop": false
+    },
+    "pickup": {
+      "anchor": [
+        96,
+        96
+      ],
+      "carry_anchor": [
+        78,
+        -12
+      ],
+      "file": "pickup.png",
+      "fps": 24,
+      "frame_count": 6,
+      "frame_height": 192,
+      "frame_width": 192,
+      "loop": false
+    },
+    "run": {
+      "anchor": [
+        96,
+        96
+      ],
+      "carry_anchor": [
+        78,
+        -12
+      ],
+      "file": "run.png",
+      "fps": 38.4,
+      "frame_count": 16,
+      "frame_height": 192,
+      "frame_width": 192,
+      "loop": true
+    },
+    "slap_back": {
+      "anchor": [
+        96,
+        96
+      ],
+      "carry_anchor": [
+        78,
+        -12
+      ],
+      "file": "slap_back.png",
+      "fps": 30,
+      "frame_count": 72,
+      "frame_height": 192,
+      "frame_width": 192,
+      "loop": false
+    },
+    "throw": {
+      "anchor": [
+        96,
+        96
+      ],
+      "carry_anchor": [
+        78,
+        -12
+      ],
+      "file": "throw.png",
+      "fps": 30.555555555555557,
+      "frame_count": 11,
+      "frame_height": 192,
+      "frame_width": 192,
+      "loop": false
+    },
+    "tuck": {
+      "anchor": [
+        96,
+        96
+      ],
+      "carry_anchor": [
+        78,
+        -12
+      ],
+      "file": "tuck.png",
+      "fps": 7.5,
+      "frame_count": 6,
+      "frame_height": 192,
+      "frame_width": 192,
+      "loop": false
+    },
+    "circus": {
+      "anchor": [
+        96,
+        96
+      ],
+      "carry_anchor": [
+        78,
+        -12
+      ],
+      "file": "circus.png",
+      "fps": 1,
+      "frame_count": 24,
+      "frame_height": 192,
+      "frame_width": 192,
+      "loop": false
+    },
+    "axe": {
+      "anchor": [
+        96,
+        96
+      ],
+      "carry_anchor": [
+        78,
+        -12
+      ],
+      "file": "axe.png",
+      "fps": 1,
+      "frame_count": 1,
+      "frame_height": 192,
+      "frame_width": 192,
+      "loop": false
+    },
+    "scramble": {
+      "anchor": [
+        96,
+        96
+      ],
+      "carry_anchor": [
+        78,
+        -12
+      ],
+      "file": "scramble.png",
+      "fps": 1,
+      "frame_count": 12,
+      "frame_height": 192,
+      "frame_width": 192,
+      "loop": false
+    },
+    "tip": {
+      "anchor": [
+        70,
+        130
+      ],
+      "carry_anchor": [
+        78,
+        -12
+      ],
+      "file": "tip.png",
+      "fps": 40,
+      "frame_count": 48,
+      "frame_height": 192,
+      "frame_width": 192,
+      "loop": false
+    }
+  },
+  "size": 96
+}
