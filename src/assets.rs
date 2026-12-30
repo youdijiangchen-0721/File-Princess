@@ -119,16 +119,33 @@ pub fn bgra(mut p: Pixmap) -> Pixmap {
     }
     p
 }
+fn valid_sprite_file(file: &str) -> bool {
+    // Custom sheets live directly in assets/sprites; reject traversal,
+    // absolute paths and non-PNG names from sprites.json (#19).
+    let path = Path::new(file);
+    !file.contains(['/', '\\', ':'])
+        && path.file_name().is_some_and(|n| n == file)
+        && path
+            .extension()
+            .is_some_and(|e| e.eq_ignore_ascii_case("png"))
+}
 fn sheet(root: &Path, s: &Spec) -> Option<Vec<Pixmap>> {
     if !(1..=256).contains(&s.frame_count)
         || s.fps <= 0.
         || !s.fps.is_finite()
         || s.frame_width == 0
         || s.frame_height == 0
+        || s.frame_width > 4096
+        || s.frame_height > 4096
+        || !valid_sprite_file(&s.file)
     {
         return None;
     }
     let file = root.join("sprites").join(&s.file);
+    // Bound decode work before reading the file (#19).
+    if fs::metadata(&file).ok()?.len() > 64 * 1024 * 1024 {
+        return None;
+    }
     let p = Pixmap::load_png(&file).ok().or_else(|| {
         // Indexed PNGs exported by some sprite editors need palette expansion.
         let rgba = image::open(&file).ok()?.into_rgba8();
@@ -196,6 +213,25 @@ impl Art {
         )
     }
 }
+#[test]
+fn sprite_file_must_be_plain_png_name() {
+    assert!(valid_sprite_file("run.png"));
+    assert!(valid_sprite_file("Run.PNG"));
+    for bad in [
+        "../run.png",
+        "..\\run.png",
+        "sub/run.png",
+        "C:\\run.png",
+        "/run.png",
+        "run.jpg",
+        "run",
+        "",
+        ".png",
+    ] {
+        assert!(!valid_sprite_file(bad), "{bad}");
+    }
+}
+
 #[test]
 fn fallback() {
     let a = Art::load(Path::new("__absent"));
